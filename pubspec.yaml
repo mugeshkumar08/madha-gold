@@ -1,0 +1,51 @@
+name: gold_expense_app
+description: "SuvarnaKosh — Gold Jewellery Expense Manager"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  shared_preferences: ^2.3.2
+  google_fonts: ^6.2.1
+  intl: ^0.19.0
+  fl_chart: ^0.69.0
+  uuid: ^4.4.2
+  provider: ^6.1.2
+  http: ^1.6.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  flutter_launcher_icons: ^0.13.1
+  flutter_native_splash: ^2.4.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/logo/
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/logo/launcher_foreground.png"
+  min_sdk_version: 21
+  adaptive_icon_background: "#1A1628"
+  adaptive_icon_foreground: "assets/logo/launcher_foreground.png"
+
+flutter_native_splash:
+  color: "#1A1628"
+  color_dark: "#090910"
+  image: "assets/logo/splash_logo.png"
+  image_dark: "assets/logo/splash_logo.png"
+  android_12:
+    color: "#1A1628"
+    color_dark: "#090910"
+    image: "assets/logo/splash_logo.png"
+    image_dark: "assets/logo/splash_logo.png"
